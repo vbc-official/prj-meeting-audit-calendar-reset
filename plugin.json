@@ -1,0 +1,17 @@
+{
+  "name": "prj-meeting-audit-calendar-reset",
+  "displayName": "Auditing Recurring Meetings to Reclaim Deep Focus Hours (Kiểm toán lịch họp định kỳ để giành lại giờ làm việc tập trung sâu)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-meeting-audit-calendar-reset",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Auditing Recurring Meetings to Reclaim Deep Focus Hours | Kiểm toán lịch họp định kỳ để giành lại giờ làm việc tập trung sâu - Rà soát lịch họp của nhóm và lãnh đạo nhằm loại bỏ các",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-meeting-audit-calendar-reset (Kiểm toán lịch họp định kỳ để giành lại giờ làm việc tập trung sâu) to my current task",
+    "Validate inputs and checklist for prj-meeting-audit-calendar-reset"
+  ]
+}
